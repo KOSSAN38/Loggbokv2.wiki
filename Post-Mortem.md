@@ -4,12 +4,9 @@
 
 Målet med detta var att skapa en simpel loggbok där du kunde skriva, öppna och spara en text som har skrivit sedan att ha en databas som ska fungera. Dessutom att använda oss av model view controller tanken. SYftet var att få mer kunskap om hur man länkar mellan kod och databas, sedan att lära oss mer om GUI. Insperationen för hur jag tänkte kom lite ifrån den tidigare databasen som jag fick göra.
 
-Här beskriver du kortfattat arbetets syfte/mål, arbetssätt, genomförande.
-Vad är det för något du ska utveckla, berätta om din inspiration och ideer.
+## Bakgrund
 
-##Bakgrund
-
-Tekniken jag använde mig av var att tänka objektorienterat samt model view controller-tanken, att det grafiska gränsnittet inte ska ha någon effekt på loggbokens inre struktur. Varför jag använde detta är för att lära mig mer om 
+Tekniken jag använde mig av var att tänka objektorienterat samt model view controller-tanken, att det grafiska gränsnittet inte ska ha någon effekt på loggbokens inre struktur. Varför jag använde detta är för att lära mig mer om hur man skriver kod på ett sådant sätt och att planera det på ett ojekt orienterat sätt. Planeringen började med att brainstorma vad den skulle innehålla sedan hur det skulle gå ihop med varandra, sedan att sätta upp ett draw.io för att få det objekt orienterande tanke med det hela. Efter detta så gick jag in med att koda alltihop.
 
 * Här beskriver du den teknik du har använt och motiverar detta.
 * Berätta om ditt planeringsarbete.
