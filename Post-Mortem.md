@@ -1,4 +1,4 @@
-### Welcome to the Loggbokv2 Post Mortem
+# Welcome to the Loggbokv2 Post Mortem
 
 ## Inledning
 
