@@ -8,11 +8,10 @@ Målet med detta var att skapa en simpel loggbok där du kunde skriva, öppna oc
 
 Tekniken jag använde mig av var att tänka objektorienterat samt model view controller-tanken, att det grafiska gränsnittet inte ska ha någon effekt på loggbokens inre struktur. Varför jag använde detta är för att lära mig mer om hur man skriver kod på ett sådant sätt och att planera det på ett ojekt orienterat sätt. Planeringen började med att brainstorma vad den skulle innehålla sedan hur det skulle gå ihop med varandra, sedan att sätta upp ett draw.io för att få det objekt orienterande tanke med det hela. Efter detta så gick jag in med att koda alltihop.
 
-* Här beskriver du den teknik du har använt och motiverar detta.
-* Berätta om ditt planeringsarbete.
-* Redovisa din planering och dess delar.
+## Positiva erfarenheter
 
-##Positiva erfarenheter
+Det som gick bra med projektet var själva kodandet, det gick lite långsamt i början med att förstå vart jag ska börja koda efter planeringen mendet löste sig relativt snabbt. Att min kod fungerande på var riktigt bra eftersom att då behövde jag inte spendera allt för mycket tid på det. Varöfr det gick bra var för att jag fråga mycket om hjälp innan sedan att jag kollade på olika videor på exempel kod för att se hur dom har löst med till exempel hur de gjorde sin författar roll, med mera. 
+
 Här beskriver du vad som har gått bra i ditt projekt och analyserar varför.
 
 ##Negativa erfarenheter
